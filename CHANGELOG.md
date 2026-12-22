@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-22
+
+### Fixed
+
+- Loosened the `python-dateutil` requirement from `>=4.0.0` to `>=2.8.2`, so the package can be
+  installed alongside libraries that pin dateutil 2.x (e.g. celery pins `2.9.0.post0`).
+
 ## [0.2.0] - 2026-11-19
 
 ### Added
@@ -73,6 +80,7 @@ Copernicus Data Space Ecosystem (CDSE).
 - **Documentation** – README and per-topic guides in `docs/`.
 - **License** – MIT.
 
-[Unreleased]: https://github.com/janpeix04/sentinel-hub/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/janpeix04/sentinel-hub/compare/v0.2.1...HEAD
+[0.2.1]: https://github.com/janpeix04/sentinel-hub/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/janpeix04/sentinel-hub/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/janpeix04/sentinel-hub/releases/tag/v0.1.0
